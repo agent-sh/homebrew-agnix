@@ -1,8 +1,8 @@
 class Agnix < Formula
   desc "Lint AI agent configuration files"
   homepage "https://github.com/agent-sh/agnix"
-  url "https://github.com/agent-sh/agnix/archive/refs/tags/v0.63.0.tar.gz"
-  sha256 "9d5ec295d0929dcc048e380da89bd71bd4d44bfab881794a0eca28d684c5bea0"
+  url "https://github.com/agent-sh/agnix/archive/refs/tags/v0.63.1.tar.gz"
+  sha256 "3a230b6523888e68b6cda950a8c3739d1553981268234a4c00ff00f641e8fd85"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/agent-sh/agnix.git", branch: "main"
 
